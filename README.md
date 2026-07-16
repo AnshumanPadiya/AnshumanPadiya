@@ -17,7 +17,3 @@
 
 
 [![@anshumanpadiya's Holopin board](https://holopin.me/anshumanpadiya)](https://holopin.io/@anshumanpadiya)
-
-
-
-<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=anshumanpadiya&" alt="anshumanpadiya" /></p>
