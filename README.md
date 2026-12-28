@@ -30,7 +30,7 @@ Backend & Cloud Engineer (3+ yrs) building distributed systems, high-reliability
 <!-- - **[TrustFill](https://github.com/AnshumanPadiya/trustfill)** *(in progress)* — Citation-backed B2B security questionnaire auto-filler that preserves `.xlsx` formatting and enforces grounded abstention. -->
 - **[Co-Write](https://github.com/AnshumanPadiya/co-write)** — Real-time collaborative document editor engineered for low-latency sync and scalable backend state.
 
-### Production Experience Highlights
+### Experience
 - Built multi-warehouse order/suborder pipelines, plug-and-play payment gateway routers, RBAC, and zero-downtime AWS EC2 CI/CD workflows.
 - Architected internal caching SDKs, subscription proration engines, and async notification/queue systems (Redis, BullMQ, SQS/SNS).
 
