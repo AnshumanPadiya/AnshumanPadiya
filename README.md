@@ -34,8 +34,8 @@ Backend & Cloud Engineer (3+ yrs) building distributed systems, high-reliability
 - Built multi-warehouse order/suborder pipelines, plug-and-play payment gateway routers, RBAC, and zero-downtime AWS EC2 CI/CD workflows.
 - Architected internal caching SDKs, subscription proration engines, and async notification/queue systems (Redis, BullMQ, SQS/SNS).
 
-### Open Source
-- **[grommet/grommet](https://github.com/grommet/grommet)** — Contributed UI/component fixes.
+### Open Source (Merged PRs)
+- **[grommet/grommet](https://github.com/search?q=org%3Agrommet+is%3Apr+is%3Amerged+author%3AAnshumanPadiya&type=pullrequests)** — Contributed UI/component fixes.
 
 ---
 
