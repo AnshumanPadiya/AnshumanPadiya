@@ -29,7 +29,7 @@ Backend & Cloud Engineer (3+ yrs) building distributed systems, high-reliability
 <!-- - **[TraceGate](https://github.com/AnshumanPadiya/tracegate)** *(in progress)* — Multi-tenant, eval-gated AI knowledge & inference gateway with hybrid retrieval (`pgvector` + BM25), MCP tool execution, CI regression gates, and OpenTelemetry trace replay. -->
 <!-- - **[TrustFill](https://github.com/AnshumanPadiya/trustfill)** *(in progress)* — Citation-backed B2B security questionnaire auto-filler that preserves `.xlsx` formatting and enforces grounded abstention. -->
 - **[Co-Write](https://github.com/AnshumanPadiya/co-write)** — Real-time collaborative document editor engineered for low-latency sync and scalable backend state.
-- **[CGWB](https://github.com/Aaliya-Ali/CGWB)** -- A groundwater isotopes visualization portal built for the Ministry of Jal Shakti in SIH'22.
+- **[CGWB](https://github.com/Aaliya-Ali/CGWB)** — A groundwater isotopes visualization portal built for the Ministry of Jal Shakti in SIH'22.
 
 ### Experience
 - Built multi-warehouse order/suborder pipelines, plug-and-play payment gateway routers, RBAC, and zero-downtime AWS EC2 CI/CD workflows.
